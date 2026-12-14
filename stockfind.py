@@ -37,7 +37,7 @@ def supabase_request(method, table="watchlist", params=None, payload=None, prefe
     headers = {
         "apikey": key,
         "Authorization": f"Bearer {key}",
-        "Content-Type": "application/json",
+        "Content-Type": "application/json",https://stock.naver.com/domestic/stock/003490/price
     }
     if prefer:
         headers["Prefer"] = prefer
@@ -629,7 +629,7 @@ def analyze_stock(code, name, current_change):
             last, prev, ichimoku_status, w_ichimoku_status, cci_now, cci_prev,
             weekly_two_bullish, ma20_breakout, dual_cloud_breakout, accum_level
         )
-        chart_url = f"https://stock.naver.com/fchart/domestic/stock/{code}"
+        chart_url = f"https://stock.naver.com/domestic/stock/{code}/price"
 
         return [
             code, name, current_change,
