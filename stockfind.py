@@ -133,7 +133,7 @@ def get_watch_baseline(code, requested_date):
 
 @st.cache_data(ttl=900, show_spinner=False)
 def get_cached_watch_price_data(code):
-    return get_price_data(code, max_pages=10, page_size=60)
+    return get_price_data(code, max_pages=20, page_size=60)
 
 # ─────────────────────────────────────────────
 # 1. 네이버 개편 대응 API 헬퍼 함수
@@ -195,7 +195,7 @@ def get_market_sum_pages(page_list, market="KOSPI"):
         return pd.DataFrame(columns=['종목코드', '종목명', '등락률', '현재가'])
     return pd.DataFrame(all_stocks)
 
-def get_price_data(code, max_pages=10, page_size=60):
+def get_price_data(code, max_pages=20, page_size=60):
     """
     [검증 완료] 신규 비동기 일별 시세 API를 사용하여
     단 10번의 호출로 600일 치 가격 데이터를 고속으로 긁어옵니다.
