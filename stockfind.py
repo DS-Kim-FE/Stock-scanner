@@ -444,7 +444,7 @@ def analyze_stock(code, name, current_change, foreign_dict=None, fetch_investor=
             last, prev, ichimoku_status, w_ichimoku_status, cci_now, cci_prev
         )
         
-        chart_url = f"https://finance.naver.com/item/fchart.naver?code={code}"
+        chart_url = f"https://stock.naver.com/domestic/stock/{code}/price"
         
         return [
             code, name, current_change,
